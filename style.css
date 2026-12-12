@@ -1,15 +1,19 @@
+/* The map fills its container and keeps a consistent viewing height. */
 #map {
   width: 100%;
   height: 560px;
   min-height: 560px;
 }
 
+/* This parent provides the positioning context for the loading overlay. */
 .map-shell {
   width: 100%;
   height: 560px;
   position: relative;
 }
 
+/* CSS Grid centers the loading message horizontally and vertically.
+   `inset: 0` stretches the overlay to all four edges of its positioned parent. */
 .map-loading {
   position: absolute;
   inset: 0;
@@ -19,8 +23,7 @@
   z-index: 500;
 }
 
+/* Hide the overlay after the feed finishes loading. */
 .map-loading.hidden {
   display: none;
 }
-
-
